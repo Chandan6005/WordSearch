@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Search Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>Word Search</h1>
+            <p class="sub">Find the hidden words — click or drag across letters.</p>
+        </header>
+
+        <main class="app-main">
+            <section class="controls">
+                <div class="buttons">
+                    <button id="startGame" class="btn primary">Start Game</button>
+                    <button id="undoBtn" class="btn">Undo</button>
+                    <button id="resetBtn" class="btn">Reset Selection</button>
+                </div>
+                <div class="status">
+                    <span id="foundCount">Found: 0</span>
+                </div>
+            </section>
+
+            <section class="game">
+                <div id="grid" class="grid" aria-label="Word Search grid"></div>
+
+                <aside id="wordListContainer" class="word-list">
+                    <h3>Find These Words</h3>
+                    <ul id="wordList"></ul>
+                </aside>
+            </section>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
